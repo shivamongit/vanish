@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="55%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#5b21b6"/>
+    </radialGradient>
+    <linearGradient id="core" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.7"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#08080b"/>
+  <rect width="128" height="128" rx="28" fill="url(#g)" opacity="0.12"/>
+  <circle cx="64" cy="64" r="38" fill="none" stroke="url(#g)" stroke-width="3" opacity="0.8"/>
+  <circle cx="64" cy="64" r="26" fill="url(#g)" opacity="0.85" filter="url(#glow)"/>
+  <circle cx="64" cy="64" r="12" fill="url(#core)"/>
+  <circle cx="64" cy="64" r="2.5" fill="#1f1b2e"/>
+  <!-- Dispersing particles -->
+  <circle cx="92" cy="42" r="2" fill="#c4b5fd" opacity="0.75"/>
+  <circle cx="100" cy="58" r="1.4" fill="#a78bfa" opacity="0.55"/>
+  <circle cx="28" cy="90" r="2.2" fill="#c4b5fd" opacity="0.7"/>
+  <circle cx="36" cy="30" r="1.8" fill="#a78bfa" opacity="0.6"/>
+  <circle cx="98" cy="92" r="1.5" fill="#c4b5fd" opacity="0.5"/>
+</svg>
